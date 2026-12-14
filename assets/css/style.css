@@ -108,7 +108,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .hero-media::after{
   content:"";position:absolute;inset:0;
   background:
-    linear-gradient(180deg, rgba(14,18,1,.55) 0%, rgba(14,18,1,.15) 35%, rgba(14,18,1,.25) 60%, rgba(14,18,1,.8) 100%);
+    linear-gradient(180deg, rgba(14,18,1,.55) 0%, rgba(14,18,1,.15) 35%, rgba(14,18,1,.35) 62%, rgba(14,18,1,.9) 100%);
 }
 .hero-title{position:absolute;inset:0;pointer-events:none}
 .hero-line{
