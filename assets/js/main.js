@@ -157,7 +157,7 @@
     // Koyu zeminden krem zemine
     if(light){
       const lt=light.getBoundingClientRect().top;
-      body.classList.toggle('light',lt<vh*.55);
+      body.classList.toggle('light',lt<vh*.8);
     }
   }
 
@@ -170,7 +170,7 @@
       body.classList.toggle('past-hero',window.scrollY>vh*.85);
       body.classList.toggle('at-hero',window.scrollY<vh*.6);
       grows.forEach(({fig})=>fig.style.setProperty('--g',1));
-      if(light) body.classList.toggle('light',light.getBoundingClientRect().top<vh*.55);
+      if(light) body.classList.toggle('light',light.getBoundingClientRect().top<vh*.8);
     };
     window.addEventListener('scroll',simple,{passive:true}); simple();
   }else{
@@ -200,12 +200,12 @@
     const co=new IntersectionObserver(es=>es.forEach(e=>{
       if(!e.isIntersecting) return;
       const el=e.target, to=+el.dataset.count, t0=performance.now(), dur=1500;
-      const step=now=>{
-        const k=clamp((now-t0)/dur);
+      const step=()=>{
+        const k=clamp((performance.now()-t0)/dur);
         el.textContent=Math.round(to*(1-Math.pow(1-k,3)));
-        if(k<1) requestAnimationFrame(step);
+        if(k<1) setTimeout(step,30);
       };
-      requestAnimationFrame(step); co.unobserve(el);
+      step(); co.unobserve(el);
     }),{threshold:.6});
     counters.forEach(el=>{ el.textContent='0'; co.observe(el); });
   }
