@@ -57,14 +57,14 @@ $section = $secMatch.Value
 # Replace images by article order to avoid repeated first-match replacements
 $desiredOrder = @(
   'assets/img/projects/bayram-apt.jpg',
-  'assets/img/projects/dostlar-sitesi.png',
-  'assets/img/projects/huzur-sitesi.png',
-  'assets/img/projects/papatya-evleri.png',
+  'assets/img/projects/dostlar-sitesi.jpg',
+  'assets/img/projects/huzur-sitesi.jpg',
+  'assets/img/projects/papatya-evleri.jpg',
   'assets/img/projects/tahir-turan-sitesi.jpg',
-  'assets/img/projects/bayraktar-apt.png',
-  'assets/img/projects/uslu-apt.png',
-  'assets/img/projects/kayalar-apt.png',
-  'assets/img/projects/yakut-apt.png'
+  'assets/img/projects/bayraktar-apt.jpg',
+  'assets/img/projects/uslu-apt.jpg',
+  'assets/img/projects/kayalar-apt.jpg',
+  'assets/img/projects/yakut-apt.jpg'
 )
 
 $articlePattern = '(?s)(<article\s+class=\"project\".*?<\/article>)'
