@@ -66,9 +66,9 @@
     const vh=window.innerHeight;
     blocks.forEach(el=>{
       const r=el.getBoundingClientRect();
-      // Blok ekranın %85'ine girince başlar, %35'ine gelince biter
-      const start=vh*.85, end=vh*.35;
-      const t=Math.min(1,Math.max(0,(start-r.top)/(start-end+r.height*.5)));
+      // Bloğun üstü ekranın %90'ına girince başlar, alt kenarı %70'e gelince tamamlanır
+      const start=vh*.9, end=vh*.7;
+      const t=Math.min(1,Math.max(0,(start-r.top)/(start-end+r.height)));
       const spans=el.querySelectorAll('.w');
       const n=Math.round(t*spans.length);
       spans.forEach((s,i)=>s.classList.toggle('on',i<n));
@@ -116,7 +116,7 @@
         if(!e.isIntersecting) return;
         const el=e.target, to=+el.dataset.count, t0=performance.now(), dur=1400;
         const step=now=>{
-          const k=Math.min(1,(now-t0)/dur);
+          const k=Math.min(1,Math.max(0,(now-t0)/dur));
           el.textContent=Math.round(to*(1-Math.pow(1-k,3)));
           if(k<1) requestAnimationFrame(step);
         };
