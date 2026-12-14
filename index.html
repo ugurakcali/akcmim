@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0E1201" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="icon" href="assets/img/logo-koyu.png" type="image/png" />
   <meta property="og:title" content="AKC Kentsel Dönüşüm Ofisi" />
@@ -19,236 +19,388 @@
 </head>
 <body class="is-loading">
 
-  <!-- Açılış -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <span class="loader-word">AKC</span>
-  </div>
+  <div class="loader" id="loader" aria-hidden="true"><span class="loader-word">AKC</span></div>
+  <div class="grain" aria-hidden="true"></div>
 
-  <header class="site-header" id="siteHeader">
-    <a href="#top" class="brand" aria-label="AKC Kentsel Dönüşüm, başa dön">
-      <img src="assets/img/logo-krem.png" alt="AKC" width="954" height="619" />
-    </a>
-    <nav class="nav" id="mainNav" aria-label="Ana menü">
-      <a href="#projeler" class="roll" data-text="Projeler"><span>Projeler</span></a>
-      <a href="#hizmetler" class="roll" data-text="Hizmetler"><span>Hizmetler</span></a>
-      <a href="#surec" class="roll" data-text="Süreç"><span>Süreç</span></a>
-      <a href="#sss" class="roll" data-text="SSS"><span>SSS</span></a>
-      <a href="#iletisim" class="btn-box">Ücretsiz Keşif <span aria-hidden="true">↗</span></a>
-    </nav>
-    <button class="menu-toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mainNav">
-      <span></span><span></span>
-    </button>
+  <header class="hdr" id="hdr">
+    <a href="#top" class="hdr-logo" aria-label="AKC Kentsel, başa dön">AKC <span>KENTSEL</span></a>
+    <div class="hdr-right">
+      <nav class="navbox" aria-label="Ana menü">
+        <a href="#projeler" class="roll">Projeler</a>
+        <a href="#hizmetler" class="roll">Hizmetler</a>
+        <a href="#surec" class="roll">Süreç</a>
+        <a href="#iletisim" class="roll">İletişim</a>
+      </nav>
+      <a href="#iletisim" class="btn btn--cream hdr-cta"><span class="roll">Ücretsiz Keşif</span><i class="arr" aria-hidden="true">↗</i></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu"><span class="roll" data-alt="Kapat">Menü</span></button>
+    </div>
   </header>
 
+  <div class="mmenu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobil menü">
+      <a href="#projeler"><i>1</i>Projeler</a>
+      <a href="#hizmetler"><i>2</i>Hizmetler</a>
+      <a href="#surec"><i>3</i>Süreç</a>
+      <a href="#sss"><i>4</i>SSS</a>
+      <a href="#iletisim"><i>5</i>İletişim</a>
+    </nav>
+    <a href="#iletisim" class="btn btn--cream">Ücretsiz Keşif <i class="arr" aria-hidden="true">↗</i></a>
+  </div>
+
   <main id="top">
+    <h1 class="sr">AKC Kentsel Dönüşüm Ofisi, Antalya</h1>
 
-    <!-- Giriş -->
-    <section class="hero">
-      <div class="hero-media" aria-hidden="true">
-        <img src="assets/img/projects/bayram-apt.jpg" alt="" />
-      </div>
-      <h1 class="hero-title">
-        <span class="hero-line hero-line--top"><span>AKC</span></span>
-        <span class="hero-line hero-line--bottom"><span>Kentsel</span></span>
-        <span class="visually-hidden">Kentsel Dönüşüm Ofisi</span>
-      </h1>
-      <div class="hero-foot">
-        <p>Güvenli yuvalar, güçlü gelecek.<br>Antalya'da arsa sahipleri için uçtan uca kentsel dönüşüm.</p>
-        <a href="#iletisim" class="btn-pill">Ücretsiz Keşif Talep Et <span aria-hidden="true">↗</span></a>
-      </div>
-      <p class="hero-caption">Bayram Apt. · Bahçelievler</p>
+    <!-- Giriş + üstüne binen yazı -->
+    <div class="stack">
+      <section class="hero" id="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img class="slide warm on" src="assets/img/projects/bayram-apt.jpg" alt="" />
+          <img class="slide warm" src="assets/img/projects/tahir-turan-sitesi.jpg" alt="" />
+          <img class="slide warm" src="assets/img/projects/huzur-sitesi.jpg" alt="" />
+          <img class="slide warm" src="assets/img/projects/kayalar-apt.jpg" alt="" />
+        </div>
+        <div class="hero-shade" id="heroShade"></div>
+        <p class="hero-word hero-word--a" aria-hidden="true"><span>A</span><span>K</span><span>C</span></p>
+        <p class="hero-word hero-word--b" aria-hidden="true"><span>K</span><span>E</span><span>N</span><span>T</span><span>S</span><span>E</span><span>L</span></p>
+        <div class="hero-foot">
+          <p>Güvenli yuvalar, güçlü gelecek.<br>Antalya'da uçtan uca kentsel dönüşüm.</p>
+          <a href="#iletisim" class="btn btn--cream"><span class="roll">Ücretsiz Keşif</span><i class="arr" aria-hidden="true">↗</i></a>
+        </div>
+      </section>
+
+      <section class="statement" aria-label="Biz kimiz">
+        <p class="big-words" data-words>
+          <span class="bw-first">Riskli</span>
+          <span class="bw-rest">yapı tespitinden anahtar teslimine kadar, kentsel dönüşümün her adımında arsa sahiplerinin yanındayız.</span>
+        </p>
+      </section>
+    </div>
+
+    <!-- Büyüyen geniş fotoğraf -->
+    <section class="wide" data-grow>
+      <figure class="wide-fig">
+        <img class="warm" src="assets/img/projects/kayalar-apt.jpg" alt="Kayalar Apartmanı, Kültür Mahallesi" loading="lazy" />
+        <figcaption class="wide-cap"><span class="chip chip--sq chip--dk">Kayalar Apt.</span><span class="chip chip--dk">Kültür Mah.</span></figcaption>
+      </figure>
     </section>
-
-    <!-- Tanıtım cümlesi -->
-    <section class="statement section-cream">
-      <p class="statement-text" data-reveal-words>
-        Riskli yapı tespitinden anahtar teslimine kadar, kentsel dönüşümün her adımında arsa sahiplerinin yanındayız. Şeffaf sözleşme, adil paylaşım ve sağlam yapılar.
-      </p>
-      <div class="stats">
-        <div class="stat"><strong data-count="30">30</strong><sup>+</sup><span>Proje</span></div>
-        <div class="stat"><strong data-count="400">400</strong><sup>+</sup><span>Bağımsız bölüm</span></div>
-        <div class="stat"><strong data-count="15">15</strong><sup>+</sup><span>Yıl deneyim</span></div>
-      </div>
-    </section>
-
-    <!-- Geniş fotoğraf -->
-    <figure class="wide-photo">
-      <div class="wide-photo-inner" data-parallax>
-        <img src="assets/img/projects/kayalar-apt.jpg" alt="Kayalar Apt., Kültür Mahallesi" loading="lazy" />
-      </div>
-      <figcaption>Kayalar Apt. <span>Kültür Mah. · 8 daire</span></figcaption>
-    </figure>
 
     <!-- Projeler -->
-    <section id="projeler" class="projects section-cream">
-      <div class="section-head">
-        <span class="eyebrow">Seçili işler</span>
-        <h2><span class="count">9</span> Proje</h2>
-        <p>Resmi referanslarımızdan derlenmiştir.</p>
+    <section class="projects" id="projeler">
+      <div class="sec-top">
+        <div class="chips"><span class="chip chip--sq">9</span><span class="chip">Proje</span></div>
+        <h2 class="huge">Projeler</h2>
       </div>
-      <div class="project-grid">
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/bayram-apt.jpg" alt="Bayram Apt." loading="lazy" /></div>
-          <h3>Bayram Apt.</h3>
-          <ul class="meta"><li>Bahçelievler Mah.</li><li>12 daire</li><li>877 ada 52 parsel</li></ul>
+      <div class="grid">
+        <article class="card card--tall">
+          <div class="card-img"><img class="warm" src="assets/img/projects/bayram-apt.jpg" alt="Bayram Apt., Bahçelievler Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Bayram</span></span> <span class="tw"><span>Apt.</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>12 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Bahçelievler</span>
+              <span class="chip">Ada 877/52</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/dostlar-sitesi.jpg" alt="Dostlar Sitesi" loading="lazy" /></div>
-          <h3>Dostlar Sitesi</h3>
-          <ul class="meta"><li>Şafak Mah.</li><li>36 daire</li><li>25063 ada 3 parsel</li></ul>
+        <article class="card card--square">
+          <div class="card-img"><img class="warm" src="assets/img/projects/dostlar-sitesi.jpg" alt="Dostlar Sitesi, Şafak Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Dostlar</span></span> <span class="tw"><span>Sitesi</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>36 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Şafak</span>
+              <span class="chip">Ada 25063/3</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/huzur-sitesi.jpg" alt="Huzur Sitesi" loading="lazy" /></div>
-          <h3>Huzur Sitesi</h3>
-          <ul class="meta"><li>Şafak Mah.</li><li>42 daire</li><li>25063 ada 3 parsel</li></ul>
+        <article class="card card--square">
+          <div class="card-img"><img class="warm" src="assets/img/projects/huzur-sitesi.jpg" alt="Huzur Sitesi, Şafak Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Huzur</span></span> <span class="tw"><span>Sitesi</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>42 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Şafak</span>
+              <span class="chip">Ada 25063/3</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/papatya-evleri.jpg" alt="Papatya Evleri Sitesi" loading="lazy" /></div>
-          <h3>Papatya Evleri Sitesi</h3>
-          <ul class="meta"><li>Şafak Mah.</li><li>40 daire</li><li>25073 ada 5 parsel</li></ul>
+        <article class="card card--tall">
+          <div class="card-img"><img class="warm" src="assets/img/projects/papatya-evleri.jpg" alt="Papatya Evleri Sitesi, Şafak Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Papatya</span></span> <span class="tw"><span>Evleri</span></span> <span class="tw"><span>Sitesi</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>40 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Şafak</span>
+              <span class="chip">Ada 25073/5</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/tahir-turan-sitesi.jpg" alt="Tahir Turan Sitesi" loading="lazy" /></div>
-          <h3>Tahir Turan Sitesi</h3>
-          <ul class="meta"><li>Göçerler Mah.</li><li>28 daire</li><li>25899 ada 4 parsel</li></ul>
+        <article class="card card--tall">
+          <div class="card-img"><img class="warm" src="assets/img/projects/tahir-turan-sitesi.jpg" alt="Tahir Turan Sitesi, Göçerler Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Tahir</span></span> <span class="tw"><span>Turan</span></span> <span class="tw"><span>Sitesi</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>28 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Göçerler</span>
+              <span class="chip">Ada 25899/4</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/bayraktar-apt.jpg" alt="Bayraktar Apt." loading="lazy" /></div>
-          <h3>Bayraktar Apt.</h3>
-          <ul class="meta"><li>Ayanoğlu Mah.</li><li>8 daire</li><li>1493 ada 11 parsel</li></ul>
+        <article class="card card--square">
+          <div class="card-img"><img class="warm" src="assets/img/projects/bayraktar-apt.jpg" alt="Bayraktar Apt., Ayanoğlu Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Bayraktar</span></span> <span class="tw"><span>Apt.</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>8 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Ayanoğlu</span>
+              <span class="chip">Ada 1493/11</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/uslu-apt.jpg" alt="Uslu Apt." loading="lazy" /></div>
-          <h3>Uslu Apt.</h3>
-          <ul class="meta"><li>Habibler Mah.</li><li>6 daire</li><li>1743 ada 20 parsel</li></ul>
+        <article class="card card--square">
+          <div class="card-img"><img class="warm" src="assets/img/projects/uslu-apt.jpg" alt="Uslu Apt., Habibler Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Uslu</span></span> <span class="tw"><span>Apt.</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>6 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Habibler</span>
+              <span class="chip">Ada 1743/20</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/kayalar-apt.jpg" alt="Kayalar Apt." loading="lazy" /></div>
-          <h3>Kayalar Apt.</h3>
-          <ul class="meta"><li>Kültür Mah.</li><li>8 daire</li><li>10248 ada 6 parsel</li></ul>
+        <article class="card card--tall">
+          <div class="card-img"><img class="warm" src="assets/img/projects/kayalar-apt.jpg" alt="Kayalar Apt., Kültür Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Kayalar</span></span> <span class="tw"><span>Apt.</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>8 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Kültür</span>
+              <span class="chip">Ada 10248/6</span>
+            </div>
+          </div>
         </article>
-        <article class="project fade-up">
-          <div class="project-img"><img src="assets/img/projects/yakut-apt.jpg" alt="Yakut Apt." loading="lazy" /></div>
-          <h3>Yakut Apt.</h3>
-          <ul class="meta"><li>Şafak Mah.</li><li>15 daire</li><li>8594 ada 12 parsel</li></ul>
-        </article>
+        <article class="card card--tall">
+          <div class="card-img"><img class="warm" src="assets/img/projects/yakut-apt.jpg" alt="Yakut Apt., Şafak Mahallesi, Antalya" loading="lazy" /></div>
+          <div class="card-meta">
+            <h3 class="card-title"><span class="tw"><span>Yakut</span></span> <span class="tw"><span>Apt.</span></span></h3>
+            <div class="chips">
+              <span class="chip chip--sq"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 14V3.5L8 2l5 1.5V14M3 14h10M6 5.5h1M9 5.5h1M6 8h1M9 8h1M6 10.5h1M9 10.5h1" /></svg>15 daire</span>
+              <span class="chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.5s4.5-4.2 4.5-7.8a4.5 4.5 0 0 0-9 0c0 3.6 4.5 7.8 4.5 7.8Z"/><circle cx="8" cy="6.6" r="1.6"/></svg>Şafak</span>
+              <span class="chip">Ada 8594/12</span>
+            </div>
+          </div>
+        </article>      </div>
+    </section>
+
+    <!-- Merhaba -->
+    <section class="hello">
+      <h2 class="mega up"><span class="tw"><span>Merhaba,</span></span> <span class="tw"><span>biz</span></span> <span class="tw"><span>AKC</span></span></h2>
+      <div class="hello-grid">
+        <div class="hello-text">
+          <p class="up">AKC Kentsel Dönüşüm Ofisi olarak Antalya'da arsa sahiplerinin yanında duruyoruz. 15 yılı aşkın deneyimle 30'dan fazla projede, 400'ü aşkın bağımsız bölümde çalıştık.</p>
+          <p class="up">Riskli yapı tespitinden anahtar teslimine kadar her adımı biz yürütüyoruz. Resmi işleri sizin yerinize takip ediyor, her aşamada ne olduğunu açıkça anlatıyoruz.</p>
+          <p class="up">Şeffaf sözleşme, adil paylaşım ve sağlam yapılar. Ofisimiz Muratpaşa'da, kapımız açık.</p>
+          <a href="#iletisim" class="btn btn--cream up"><span class="roll">Ücretsiz Keşif</span><i class="arr" aria-hidden="true">↗</i></a>
+        </div>
+        <figure class="hello-img" data-corner>
+          <img class="warm" src="assets/img/projects/tahir-turan-sitesi.jpg" alt="Tahir Turan Sitesi, Göçerler Mahallesi" loading="lazy" />
+        </figure>
       </div>
     </section>
 
-    <!-- Hizmetler -->
-    <section id="hizmetler" class="services section-dark">
-      <div class="section-head">
-        <span class="eyebrow">Ne yapıyoruz</span>
-        <h2>Hizmetlerimiz</h2>
+    <!-- Yapışkan çizim -->
+    <section class="draw" id="draw" aria-label="Güvenle dönüşün. Sağlam yapılar.">
+      <div class="draw-pin">
+        <svg class="draw-svg" id="drawSvg" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+          <g class="ln">
+            <path d="M40 560H560"/>
+            <path d="M150 560V170H450V560"/>
+            <path d="M130 170H470L450 140H150Z"/>
+            <path d="M250 140V105H350V140"/>
+            <path d="M265 105V90H335V105"/>
+            <path d="M270 560V470H330V560"/>
+            <path d="M300 470V560"/>
+            <path d="M175 205h50v55h-50zM275 205h50v55h-50zM375 205h50v55h-50z"/>
+            <path d="M175 290h50v55h-50zM275 290h50v55h-50zM375 290h50v55h-50z"/>
+            <path d="M175 375h50v55h-50zM275 375h50v55h-50zM375 375h50v55h-50z"/>
+            <path d="M160 270H240M260 270H340M360 270H440M160 355H240M260 355H340M360 355H440M160 440H240M260 440H340M360 440H440"/>
+            <path d="M60 560V60M60 60H540M60 60L110 110M540 60V95M520 60L540 80M80 60V560"/>
+            <path d="M540 95V130M530 130H550"/>
+          </g>
+        </svg>
+        <h2 class="draw-title"><span>Güvenle dönüşün.</span><span>Sağlam yapılar.</span></h2>
       </div>
-      <ol class="numbered">
-        <li class="fade-up">
-          <span class="num">1</span>
-          <h3>Riskli Yapı Tespiti</h3>
-          <p>Yetkili kurumlar aracılığıyla hızlı ve doğru tespit; raporlama ve başvuru desteği.</p>
-        </li>
-        <li class="fade-up">
-          <span class="num">2</span>
-          <h3>Hak Analizi &amp; Sözleşme</h3>
-          <p>Adil paylaşım, şeffaf sözleşme yönetimi ve malik iletişimi.</p>
-        </li>
-        <li class="fade-up">
-          <span class="num">3</span>
-          <h3>Proje &amp; Uygulama</h3>
-          <p>Mimari projelendirme, ruhsat süreçleri, şantiye ve kalite kontrol yönetimi.</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- Süreç -->
-    <section id="surec" class="process section-cream">
-      <div class="section-head">
-        <span class="eyebrow">Yol haritası</span>
-        <h2>Süreç nasıl işler?</h2>
-        <p>Şeffaf ve ölçülebilir beş adım.</p>
-      </div>
-      <ol class="steps">
-        <li class="fade-up"><span class="num">01</span><h3>Ön Görüşme &amp; Keşif</h3><p>Arsanızı ve mevcut yapınızı yerinde inceliyoruz, ihtiyaçları belirliyoruz.</p></li>
-        <li class="fade-up"><span class="num">02</span><h3>Hak Analizi</h3><p>Mülkiyet ve hak sahipliği dağılımını netleştiriyoruz.</p></li>
-        <li class="fade-up"><span class="num">03</span><h3>Projelendirme</h3><p>Mimari konsept, maliyet ve takvim planı oluşturuyoruz.</p></li>
-        <li class="fade-up"><span class="num">04</span><h3>Sözleşme &amp; Ruhsat</h3><p>Şeffaf sözleşme, resmi başvurular ve ruhsat süreçleri.</p></li>
-        <li class="fade-up"><span class="num">05</span><h3>Uygulama &amp; Teslim</h3><p>Kalite kontrol, ilerleme raporlaması ve anahtar teslimi.</p></li>
-      </ol>
     </section>
 
     <!-- Alıntı -->
-    <section class="quote section-dark">
-      <p class="quote-text" data-reveal-words>
-        Amacımız maliyet ve riskleri en aza indirerek, her malik için adil bir paylaşım sağlamak.
+    <section class="quote" aria-label="Amacımız">
+      <p class="big-words big-words--r" data-words>
+        <span class="bw-first">Amacımız</span>
+        <span class="bw-rest">maliyet ve riskleri en aza indirerek, her malik için adil bir paylaşım sağlamak.</span>
       </p>
     </section>
 
-    <!-- SSS -->
-    <section id="sss" class="faq section-cream">
-      <div class="section-head">
-        <span class="eyebrow">Merak edilenler</span>
-        <h2>Sık sorulan sorular</h2>
+    <!-- Kemerli geniş fotoğraf -->
+    <section class="wide wide--arch" data-grow data-theme-start>
+      <figure class="wide-fig">
+        <img class="warm" src="assets/img/projects/papatya-evleri.jpg" alt="Papatya Evleri Sitesi, Şafak Mahallesi" loading="lazy" />
+        <figcaption class="wide-cap"><span class="chip chip--sq chip--dk">Papatya Evleri</span><span class="chip chip--dk">Şafak Mah.</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- Açık bölüm başlar -->
+    <div class="light-zone" data-light>
+
+    <section class="services" id="hizmetler">
+      <h2 class="mega"><span class="tw"><span>Hizmet</span></span><span class="tw"><span>lerimiz</span></span></h2>
+      <div class="pcards">
+        <article class="pcard pcard--olive">
+          <div class="pcard-top">
+            <svg class="pcard-ico" viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="52" cy="52" r="34"/><circle cx="52" cy="52" r="22"/><path d="M77 77l30 30"/><path d="M52 34v36M34 52h36"/></svg>
+            <span class="chip chip--sq chip--lt">1</span>
+          </div>
+          <div class="pcard-body">
+            <h3>Riskli Yapı Tespiti</h3>
+            <p data-hl>Yetkili kurumlar aracılığıyla hızlı ve doğru tespit; raporlama ve başvuru desteği.</p>
+          </div>
+        </article>
+        <article class="pcard pcard--terra">
+          <div class="pcard-top">
+            <svg class="pcard-ico" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M60 14v92M22 40h76"/><path d="M22 40L8 72h28zM98 40L84 72h28z"/><path d="M8 72a14 8 0 0 0 28 0M84 72a14 8 0 0 0 28 0"/><path d="M40 106h40"/><circle cx="60" cy="14" r="4"/></svg>
+            <span class="chip chip--sq chip--lt">2</span>
+          </div>
+          <div class="pcard-body">
+            <h3>Hak Analizi &amp; Sözleşme</h3>
+            <p data-hl>Adil paylaşım, şeffaf sözleşme yönetimi ve malik iletişimi.</p>
+          </div>
+        </article>
+        <article class="pcard pcard--cream">
+          <div class="pcard-top">
+            <svg class="pcard-ico" viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M18 108V52a42 42 0 0 1 84 0v56z"/><path d="M34 108V58a26 26 0 0 1 52 0v50"/><path d="M60 32v76M34 74h52"/><path d="M8 108h104"/></svg>
+            <span class="chip chip--sq">3</span>
+          </div>
+          <div class="pcard-body">
+            <h3>Proje &amp; Uygulama</h3>
+            <p data-hl>Mimari projelendirme, ruhsat süreçleri, şantiye ve kalite kontrol yönetimi.</p>
+          </div>
+        </article>
       </div>
-      <div class="accordion">
+    </section>
+
+    <!-- Süreç -->
+    <section class="process" id="surec">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="mq-item">Süreç nasıl işler <span class="chip chip--sq">5</span></span>
+          <span class="mq-item">Süreç nasıl işler <span class="chip chip--sq">5</span></span>
+          <span class="mq-item">Süreç nasıl işler <span class="chip chip--sq">5</span></span>
+          <span class="mq-item">Süreç nasıl işler <span class="chip chip--sq">5</span></span>
+        </div>
+      </div>
+      <h2 class="sr">Süreç nasıl işler? Beş adım.</h2>
+      <div class="steps" id="steps" tabindex="0" aria-label="Süreç adımları, yana kaydırın">
+        <article class="step"><div class="step-top"><span class="step-n">01</span><span class="step-of">/ 05</span></div><p class="step-txt">Arsanızı ve mevcut yapınızı yerinde inceliyoruz, ihtiyaçları belirliyoruz.</p><h3 class="step-name">Ön Görüşme &amp; Keşif</h3></article>
+        <article class="step"><div class="step-top"><span class="step-n">02</span><span class="step-of">/ 05</span></div><p class="step-txt">Mülkiyet ve hak sahipliği dağılımını netleştiriyoruz.</p><h3 class="step-name">Hak Analizi</h3></article>
+        <article class="step"><div class="step-top"><span class="step-n">03</span><span class="step-of">/ 05</span></div><p class="step-txt">Mimari konsept, maliyet ve takvim planı oluşturuyoruz.</p><h3 class="step-name">Projelendirme</h3></article>
+        <article class="step"><div class="step-top"><span class="step-n">04</span><span class="step-of">/ 05</span></div><p class="step-txt">Şeffaf sözleşme, resmi başvurular ve ruhsat süreçleri.</p><h3 class="step-name">Sözleşme &amp; Ruhsat</h3></article>
+        <article class="step"><div class="step-top"><span class="step-n">05</span><span class="step-of">/ 05</span></div><p class="step-txt">Kalite kontrol, ilerleme raporlaması ve anahtar teslimi.</p><h3 class="step-name">Uygulama &amp; Teslim</h3></article>
+      </div>
+      <div class="steps-nav">
+        <button class="sq-btn" id="stepPrev" aria-label="Önceki adım">←</button>
+        <button class="sq-btn" id="stepNext" aria-label="Sonraki adım">→</button>
+      </div>
+      <div class="stats">
+        <div><p class="stat-n"><span data-count="30">30</span>+</p><p class="stat-l">Proje</p></div>
+        <div><p class="stat-n"><span data-count="400">400</span>+</p><p class="stat-l">Bağımsız bölüm</p></div>
+        <div><p class="stat-n"><span data-count="15">15</span>+</p><p class="stat-l">Yıl deneyim</p></div>
+      </div>
+    </section>
+
+    <!-- SSS -->
+    <section class="faq" id="sss">
+      <div class="sec-top">
+        <div class="chips"><span class="chip chip--sq">3</span><span class="chip">Soru</span></div>
+        <h2 class="huge">Merak edilenler</h2>
+      </div>
+      <div class="acc">
         <details>
-          <summary>Kentsel dönüşüm için ilk adım nedir?</summary>
+          <summary><span class="chip chip--sq">1</span><span class="q">Kentsel dönüşüm için ilk adım nedir?</span><i class="plus" aria-hidden="true"></i></summary>
           <p>Riskli yapı tespiti ve ön keşif görüşmesiyle başlarız. Sonrasında hak analizi ve proje planı oluşturulur.</p>
         </details>
         <details>
-          <summary>Süreç ne kadar sürer?</summary>
+          <summary><span class="chip chip--sq">2</span><span class="q">Süreç ne kadar sürer?</span><i class="plus" aria-hidden="true"></i></summary>
           <p>Projenin ölçeğine göre değişir; planlama ve ruhsat 3-6 ay, uygulama 12-24 ay arasında sürebilir.</p>
         </details>
         <details>
-          <summary>Arsa sahiplerinin mali yükü nedir?</summary>
+          <summary><span class="chip chip--sq">3</span><span class="q">Arsa sahiplerinin mali yükü nedir?</span><i class="plus" aria-hidden="true"></i></summary>
           <p>Model ve sözleşmeye göre değişir. Amacımız maliyet ve riskleri en aza indirerek adil paylaşım sağlamaktır.</p>
         </details>
       </div>
     </section>
 
     <!-- İletişim -->
-    <section id="iletisim" class="contact section-dark">
-      <div class="contact-head">
-        <span class="eyebrow">İletişim</span>
-        <h2>Projenizi<br><em>konuşalım.</em></h2>
-        <p>2 saat içinde dönüş yapıyoruz.</p>
-      </div>
+    <section class="contact" id="iletisim">
+      <h2 class="mega"><span class="tw"><span>İletişim</span></span></h2>
       <div class="contact-grid">
-        <div class="contact-info">
-          <a class="contact-line" href="tel:+905415836366"><span>Telefon</span>+90 (541) 583 63 66</a>
-          <a class="contact-line" href="https://wa.me/905415836366" target="_blank" rel="noopener"><span>WhatsApp</span>Hemen yazın ↗</a>
-          <a class="contact-line" href="mailto:akcmim@gmail.com"><span>E-posta</span>akcmim@gmail.com</a>
-          <p class="contact-line"><span>Adres</span>Muratpaşa, Antalya</p>
-          <div class="map">
-            <iframe src="https://www.google.com/maps?q=36.887848,30.690629&z=16&output=embed" title="AKC ofis konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          </div>
+        <div class="contact-left">
+          <p class="lead">Projenizi konuşalım. Ofisimiz Muratpaşa, Antalya'da. 2 saat içinde dönüş yapıyoruz.</p>
+          <ul class="clines">
+            <li><span class="chip">Telefon</span><a href="tel:+905415836366">+90 (541) 583 63 66</a></li>
+            <li><span class="chip">WhatsApp</span><a href="https://wa.me/905415836366" target="_blank" rel="noopener">Hemen yazın ↗</a></li>
+            <li><span class="chip">E-posta</span><a href="mailto:akcmim@gmail.com">akcmim@gmail.com</a></li>
+          </ul>
+          <form class="cform" id="contactForm">
+            <label><span>Ad Soyad</span><input type="text" name="name" placeholder="Adınız Soyadınız" autocomplete="name" required></label>
+            <label><span>Telefon</span><input type="tel" name="phone" placeholder="05xx xxx xx xx" autocomplete="tel" required></label>
+            <label class="full"><span>Mesaj</span><textarea name="message" rows="3" placeholder="Kısaca projenizden bahsedin" required></textarea></label>
+            <div class="full form-end">
+              <button type="submit" class="btn btn--dark"><span class="roll">WhatsApp ile gönder</span><i class="arr" aria-hidden="true">↗</i></button>
+              <p class="form-note">Mesajınız WhatsApp'ta hazır olarak açılır, siz gönderirsiniz.</p>
+            </div>
+          </form>
         </div>
-        <form class="contact-form" id="contactForm">
-          <label>Ad Soyad
-            <input type="text" name="name" placeholder="Adınız Soyadınız" autocomplete="name" required>
-          </label>
-          <label>Telefon
-            <input type="tel" name="phone" placeholder="05xx xxx xx xx" autocomplete="tel" required>
-          </label>
-          <label>Mesaj
-            <textarea name="message" rows="4" placeholder="Kısaca projenizden bahsedin" required></textarea>
-          </label>
-          <button type="submit" class="btn-pill btn-pill--cream">WhatsApp ile gönder <span aria-hidden="true">↗</span></button>
-          <p class="form-note">Mesajınız WhatsApp'ta hazır olarak açılır, siz gönderirsiniz.</p>
-        </form>
+        <div class="map">
+          <iframe src="https://www.google.com/maps?q=36.887848,30.690629&amp;z=16&amp;output=embed" title="AKC ofis konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
       </div>
     </section>
+
+    </div><!-- /light-zone -->
   </main>
 
-  <footer class="site-footer section-dark">
-    <div class="footer-word" aria-hidden="true">AKC Kentsel</div>
-    <div class="footer-row">
-      <p>© <span id="year"></span> AKC Kentsel Dönüşüm Ofisi</p>
-      <nav aria-label="Alt menü">
-        <a href="#projeler">Projeler</a>
-        <a href="#surec">Süreç</a>
-        <a href="#iletisim">İletişim</a>
-        <a href="https://www.instagram.com/akcKENTSEL/" target="_blank" rel="noopener">Instagram ↗</a>
-      </nav>
+  <footer class="foot">
+    <div class="foot-cols">
+      <div class="foot-col">
+        <div class="chips"><span class="chip chip--sq chip--ft">1</span><span class="chip chip--ft">Menü</span></div>
+        <nav aria-label="Alt menü">
+          <a href="#projeler" class="roll">Projeler</a>
+          <a href="#hizmetler" class="roll">Hizmetler</a>
+          <a href="#surec" class="roll">Süreç</a>
+          <a href="#sss" class="roll">SSS</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <div class="chips"><span class="chip chip--sq chip--ft">2</span><span class="chip chip--ft">Sosyal</span></div>
+        <nav aria-label="Sosyal medya">
+          <a href="https://www.instagram.com/akcKENTSEL/" target="_blank" rel="noopener" class="roll">Instagram</a>
+          <a href="https://wa.me/905415836366" target="_blank" rel="noopener" class="roll">WhatsApp</a>
+        </nav>
+      </div>
+      <div class="foot-col foot-col--r">
+        <div class="chips"><span class="chip chip--sq chip--ft">3</span><span class="chip chip--ft">İletişim</span></div>
+        <nav aria-label="İletişim bilgileri">
+          <a href="tel:+905415836366" class="roll">+90 541 583 63 66</a>
+          <a href="mailto:akcmim@gmail.com" class="roll">akcmim@gmail.com</a>
+          <span>Muratpaşa, Antalya</span>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-mq" aria-hidden="true">
+      <div class="foot-mq-track"><span>AKC KENTSEL</span><span>AKC KENTSEL</span><span>AKC KENTSEL</span><span>AKC KENTSEL</span></div>
+    </div>
+    <div class="foot-bottom">
+      <p>© <span id="year">2026</span> AKC Kentsel Dönüşüm Ofisi</p>
+      <p>Riskli yapı tespiti · Hak analizi · Proje &amp; uygulama</p>
     </div>
   </footer>
 
