@@ -34,6 +34,7 @@ ul{list-style:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .warm{filter:sepia(.18) saturate(.9) contrast(1.06) brightness(.96)}
+.editorial{filter:contrast(1.02) saturate(1.02)}
 :focus-visible{outline:2px solid var(--terra);outline-offset:3px}
 
 /* Film greni */
@@ -106,6 +107,7 @@ body.menu-open .hdr-logo{opacity:1;transform:none;color:var(--cream)}
 .hero{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden;color:var(--cream)}
 .hero-media{position:absolute;inset:0;background:var(--dark)}
 .hero-media .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.22) saturate(.85) contrast(1.05) brightness(.8);opacity:0;transform:scale(1.14);transition:opacity 1.6s ease,transform 9s linear}
+.hero-media .slide.editorial{filter:contrast(1.03) brightness(.88)}
 .hero-media .slide.on{opacity:1;transform:scale(1.02)}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,1,.5) 0%,rgba(14,18,1,.15) 40%,rgba(14,18,1,.15) 60%,rgba(14,18,1,.65) 100%);}
 .hero-shade::after{content:"";position:absolute;inset:0;background:var(--dark);opacity:var(--dim,0)}
@@ -135,7 +137,7 @@ body.light .big-words .w.on{color:var(--dark)}
 .wide-fig{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;
   --g:0;clip-path:inset(calc((1 - var(--g)) * 70px) calc((1 - var(--g)) * var(--pad)) round calc((1 - var(--g)) * 40px));will-change:clip-path}
 .wide-fig img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;transform:translate3d(0,var(--py,0%),0)}
-.wide-cap{position:absolute;right:calc(var(--pad) + (1 - var(--g)) * var(--pad));bottom:calc(var(--pad) + (1 - var(--g)) * 70px);display:flex;gap:4px;transition:none}
+.wide-cap{position:absolute;left:calc(var(--pad) + (1 - var(--g)) * var(--pad));bottom:calc(var(--pad) + (1 - var(--g)) * 70px);display:flex;gap:4px;transition:none}
 .wide--arch .wide-fig{clip-path:inset(calc((1 - var(--g)) * 70px) calc((1 - var(--g)) * var(--pad)) 0 round calc((1 - var(--g)) * 46vw) calc((1 - var(--g)) * 46vw) 0 0)}
 
 /* Bölüm üstü: çip + dev başlık */
@@ -282,7 +284,7 @@ details[open] .plus::after{transform:rotate(0)}
 .foot-mq{margin:110px calc(var(--pad) * -1) 34px;overflow:hidden;white-space:nowrap}
 .foot-mq-track{display:inline-flex;animation:mq 34s linear infinite}
 .foot-mq-track span{font-family:var(--serif);font-size:clamp(120px,23vw,340px);line-height:.85;letter-spacing:.01em;padding-right:.35em}
-.foot-bottom{display:flex;justify-content:space-between;gap:20px;font-size:15px;opacity:.85;flex-wrap:wrap}
+.foot-bottom{display:flex;justify-content:space-between;gap:20px;font-size:15px;opacity:.85;flex-wrap:wrap;padding-right:72px}
 
 /* WhatsApp */
 .wa-fab{position:fixed;right:20px;bottom:20px;z-index:40;width:52px;height:52px;border-radius:4px;display:grid;place-items:center;background:var(--dark);color:var(--cream);box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .4s var(--ease),background-color .9s var(--ease),color .9s var(--ease)}
